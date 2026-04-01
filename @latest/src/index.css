@@ -69,6 +69,8 @@ body {
 
         div {
             @apply flex md:flex-row flex-col md:justify-between items-center gap-5 py-5 lg:px-0 px-5 container mx-auto;
+            
+            
         }
 
         p {
@@ -152,10 +154,12 @@ body {
 
             .popular {
                 @apply space-y-8 w-full md:w-fit;
+                margin-left: 20px;
             }
 
             .loved {
                 @apply space-y-8 w-full md:w-fit pb-20 md:pb-0;
+                margin-right: 20px
             }
 
             h2 {

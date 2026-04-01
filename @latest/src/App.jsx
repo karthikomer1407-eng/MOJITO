@@ -4,6 +4,7 @@ import Hero from './Components/hero';
 import gsap from 'gsap';
 import { ScrollTrigger, SplitText } from 'gsap/all';
 import Cocktails from './Components/Cocktails';
+import About from './Components/About';
 
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
@@ -15,6 +16,7 @@ const App = () => {
      <Hero />
      {/* <div className="h-dvh bg-black" /> */}
      <Cocktails />
+     <About />
     </main>
   )
 }
